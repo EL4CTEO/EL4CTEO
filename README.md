@@ -8,4 +8,6 @@ Open-source tools for people who code with AI agents.
 - Agent skills for [Blender](https://github.com/EL4CTEO/blender-skills), [Godot](https://github.com/EL4CTEO/godot-skills) and [Roblox](https://github.com/EL4CTEO/roblox-skills).
 - MCP servers for [Roblox Studio](https://github.com/EL4CTEO/rbx-studio-mcp) and the [DevForum](https://github.com/EL4CTEO/roblox-devforum-mcp).
 
+Check out my site:  https://el4cteo.github.io
+
 All free and MIT. [Sponsor my work](https://github.com/sponsors/EL4CTEO) if it saves you time.
