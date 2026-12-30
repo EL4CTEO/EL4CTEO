@@ -1,6 +1,6 @@
 ### Hi, I'm EL4CTEO
 
-I build tools and skills for AI agents, and I measure whether they really help.
+I build tools, skills for AI agents and more
 
 Contact me: [Email me →](mailto:el4cteoreal@gmail.com?subject=Something%20slow)
 
