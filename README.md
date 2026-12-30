@@ -1,8 +1,8 @@
-### Hi, I'm EL4CTEO
+### Hi everyone, I'm EL4CTEO
 
 I build tools, skills for AI agents and more
 
-Contact me: [Email me →](mailto:el4cteoreal@gmail.com?subject=Something%20slow)
+Contact me: el4cteoreal@gmail.com or contact me here https://x.com/EL4CTEO
 
 - [**fast-anything**](https://github.com/EL4CTEO/fast-anything) ![stars](https://img.shields.io/github/stars/EL4CTEO/fast-anything?style=flat&label=%E2%98%85&color=555)  
   Optimization software for AI agents and for everyday developers to help optimize their workflows and more
@@ -13,6 +13,6 @@ Contact me: [Email me →](mailto:el4cteoreal@gmail.com?subject=Something%20slow
 - [**shrink-anything**](https://github.com/EL4CTEO/shrink-anything) ![stars](https://img.shields.io/github/stars/EL4CTEO/shrink-anything?style=flat&label=%E2%98%85&color=555)  
   Removes dead code and more
 
-**Work with me:** [Email me](mailto:el4cteoreal@gmail.com?subject=Work%20with%20me).
+**Work with me:** el4cteoreal@gmail.com or contact me here https://x.com/EL4CTEO
 
 [All my tools](https://el4cteo.github.io) · [Sponsor](https://github.com/sponsors/EL4CTEO) · Open source under MIT or Apache-2.0
