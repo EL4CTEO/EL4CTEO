@@ -16,3 +16,5 @@ Contact me: el4cteoreal@gmail.com or contact me here https://x.com/EL4CTEO
 **Work with me:** el4cteoreal@gmail.com or contact me here https://x.com/EL4CTEO
 
 [All my tools](https://el4cteo.github.io) · [Sponsor](https://github.com/sponsors/EL4CTEO) · Open source under MIT or Apache-2.0
+
+Sponsoring helps keep the projects maintained and keep the high quality bar! sponsor me here  [Sponsor](https://github.com/sponsors/EL4CTEO) thanks in advance!
